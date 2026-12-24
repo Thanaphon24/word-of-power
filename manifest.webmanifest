@@ -1,0 +1,37 @@
+{
+  "name": "Word of Power",
+  "short_name": "Word of Power",
+  "description": "เกม RPG 3 มิติบนเว็บ ร่ายเวทด้วยการแปลคำศัพท์อังกฤษเป็นไทย 1,288 คำ เล่นได้ทั้งคอมและมือถือ",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b2a30",
+  "theme_color": "#0b2a30",
+  "categories": [
+    "games",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
